@@ -14,7 +14,7 @@ The genetic algorithm implementation is fairly simply. The main code for genetic
     GeneticAlgorithm():
         TotalIterations=50
         I=10
-        Generate initial sample set of size I
+        Generate initial sample set of size I using LHS 
         For TotalIterations-I runs:
              Generate a parent set consisting of top T% candidates 
              Add L% of the remaining candidates to the parent set
