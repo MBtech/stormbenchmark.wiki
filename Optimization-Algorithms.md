@@ -28,3 +28,5 @@ The genetic algorithm implementation is fairly simply. The main code for genetic
              Cross over these parents to generate a child
              With probability M% mutate one of the features of the child
              Get the fitness of this child and add it to the parent set
+
+The actual implementation can be easily transformed to allow for generation for multiple children from parent set but currently only one child is produced from a single couple of parents because one configuration is tested at a time anyways. 
