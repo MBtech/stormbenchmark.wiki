@@ -1,3 +1,6 @@
+### The wiki is a WIP at the moment
+
+## Optimization Algorithms
 The tuning directory of the repository contains following optimization algorithms:
 - Hill climbing algorithm
 - Modified hill climbing algorithm
@@ -30,3 +33,7 @@ The genetic algorithm implementation is fairly simply. The main code for genetic
              Get the fitness of this child and add it to the parent set
 
 The actual implementation can be easily transformed to allow for generation for multiple children from parent set but currently only one child is produced from a single couple of parents because one configuration is tested at a time anyways. 
+
+The algorithm can be tried out using (given that everything else is setup)
+
+```python ga.py yamlfiles/conf_rollingtopwords_hc.yaml rollingtopwords.yaml lat_90,throughput=150000 yamlfiles/relations.yaml```
