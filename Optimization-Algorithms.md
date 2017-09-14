@@ -8,7 +8,13 @@ The tuning directory of the repository contains following optimization algorithm
 
 Description of these algorithms will be added shortly
 
-## Genetic Algorithm
+### Hill Climbing Algorithm
+
+### Modified Hill Climbing Algorithm
+
+### Rule based algorithm 
+
+### Genetic Algorithm
 The genetic algorithm implementation is fairly simply. The main code for genetic algorithm in `ga.py` is surrounded by alot of glue and support code to make it work for Apache Storm but the core algorithm is shown in the following pseudocode-like description:
     
     GeneticAlgorithm():
